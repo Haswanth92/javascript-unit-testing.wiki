@@ -27,3 +27,20 @@ Summary
 JavaScript Unit Testing may become tedious and tricky sometimes as it is performed for the front-end basically. One can use the JS libraries to for adding little ease. The challenge might become bigger as JavaScript is getting incorporated with Node.js and TypeScript.
 You should keep three things in mind while performing the test such as; The feature that needs to be tested, the final output and the expected output. Some tools and framework may help you in performing this task. Above mentioned tool lists is mentioned with most popular and useful frameworks used for JavaScript Unit Testing.
 More than these with upcoming challenges in performing testing there, some more powerful frameworks and tools may get evolved in future.
+
+
+Challenges in JavaScript Unit Testing.....
+------------------------------------------------------------->>>>
+There are certain problems one can find while performing JavaScript Unit Testing such as;
+
+Many other languages support unit testing in browsers, in the stable as well as in runtime environment but JavaScript can not
+You can understand some system actions with other languages, but this is not the case with JavaScript
+Some JavaScript are written for a web application may have multiple dependencies
+JavaScript is good to use in combination with HTML and CSS rather than on the web
+Difficulties with page rendering and DOM manipulation
+To avoid such issues what you can do is;
+
+Do not use global variables
+Do not manipulate predefined objects
+Design core functionalities based on library
+Try to create small pieces of functionalities with lesser dependencies
