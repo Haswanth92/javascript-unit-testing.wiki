@@ -1,6 +1,15 @@
 Welcome to the javascript-unit-testing wiki!
 
-JavaScript Unit Testing Frameworks
+# JavaScript Unit Testing->>>
+......................................>>>
+
+JavaScript Unit tests are usually run in the browser or on the frontend. Some JavaScript code is written for running a test for a page of the website or a single module of an application, and then this code is combined with HTML as an inline event handler
+These unit tests are organized one by one in a Suite. Each and every suite contains number of tests separately performed for a separate module
+Most importantly they don't conflict with any other module and runs with fewer dependencies on each other (some critical situation may cause dependencies)
+
+# JavaScript Unit Testing Frameworks......
+..................................................>>>>>>
+
 Sometimes you find the error message on your screen regarding such as 'Unable to load example.js' or any other JavaScript error regarding version control, these vulnerabilities comes under JavaScript Unit Testing.
 
 We will review some tools and frameworks that are being used to perform JavaScript Unit Testing.
@@ -23,13 +32,13 @@ Running JSUnit from JUnit and Ant and more than one or more browser and remote m
 
 8. AVA: AVA is simple JavaScript Unit Testing Framework. Tests are being run in parallel and serially. Parallel tests run without interrupting each other. AVA Supports asynchronous testing as well. AVA uses subprocesses to run the test.
 
-Summary
+# Summary
 JavaScript Unit Testing may become tedious and tricky sometimes as it is performed for the front-end basically. One can use the JS libraries to for adding little ease. The challenge might become bigger as JavaScript is getting incorporated with Node.js and TypeScript.
 You should keep three things in mind while performing the test such as; The feature that needs to be tested, the final output and the expected output. Some tools and framework may help you in performing this task. Above mentioned tool lists is mentioned with most popular and useful frameworks used for JavaScript Unit Testing.
 More than these with upcoming challenges in performing testing there, some more powerful frameworks and tools may get evolved in future.
 
 
-Challenges in JavaScript Unit Testing.....
+**# Challenges in JavaScript Unit Testing**.....
 ------------------------------------------------------------->>>>
 There are certain problems one can find while performing JavaScript Unit Testing such as;
 
